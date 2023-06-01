@@ -1,12 +1,23 @@
-* ver1.0.3
-> 기존 컬럼 중 order -> seq, explain -> content 수정(`JPA 오류`)
+* ver1.0.4
+> celeb 테이블 `keywords` 컬럼 추가
 
-![celebring (5)](https://github.com/t-world-team/celebring_be/assets/80824750/fd8acd6d-c546-4413-96ad-5148b3bc2735)
+![celebring (6)](https://github.com/t-world-team/celebring_be/assets/80824750/ff6bc369-85a5-4460-9cc1-5abb3820131e)
 
 
 ---
 
 #### 버전 기록
+
+<details>
+<summary>ver1.0.3</summary>
+
+<br/>
+
+> 기존 컬럼 중 order -> seq, explain -> content 수정(`JPA 오류`)
+
+![celebring (5)](https://github.com/t-world-team/celebring_be/assets/80824750/fd8acd6d-c546-4413-96ad-5148b3bc2735)
+
+</details>
 
 <details>
 <summary>ver1.0.2</summary>
