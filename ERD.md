@@ -1,12 +1,23 @@
-* ver1.0.5
-> 이미지 관련 하여 수정([참고-이슈 18](https://github.com/t-world-team/celebring_be/issues/18))
+* ver2.0
+> 재설계로 인한 DB 수정
 
-![celebring (7)](https://github.com/t-world-team/celebring_be/assets/80824750/59d6eb02-42f7-4899-a7d1-96896cbd0df5)
+![celebring (8)](https://github.com/t-world-team/celebring_be/assets/80824750/b9be9e83-3298-43dd-bfee-ef685b8e7baa)
 
 
 ---
 
 #### 버전 기록
+
+<details>
+<summary>ver1.0.5</summary>
+
+<br/>
+
+> celeb 테이블 `keywords` 컬럼 추가
+
+![celebring (6)](https://github.com/t-world-team/celebring_be/assets/80824750/ff6bc369-85a5-4460-9cc1-5abb3820131e)
+
+</details>
 
 <details>
 <summary>ver1.0.4</summary>
